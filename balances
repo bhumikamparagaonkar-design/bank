@@ -1,0 +1,19 @@
+def main():
+    print("Bank Account Balance Update")
+    
+    try:
+        # Get user inputs
+        initial_balance = float(input("Enter the initial balance: "))
+        deposit_amount = float(input("Enter the deposit amount: "))
+        
+        # Calculate updated balance
+        updated_balance = initial_balance + deposit_amount
+        
+        # Display result
+        print(f"\nUpdated balance after deposit: {updated_balance:.2f}")
+    
+    except ValueError:
+        print("Invalid input. Please enter numeric values only.")
+
+if __name__ == "__main__":
+    main()
